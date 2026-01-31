@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Legacy Lashes by Monica | Luxury Eyelash Artistry | Jacksonville, FL</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ===== LUXE LEGACY BRAND THEME ===== */
+        :root {
+            --luxe-black: #0a0a0a;
+            --luxe-dark: #1a1a1a;
+            --primary-gold: #d4af37;
+            --secondary-gold: #f4e4a6;
+            --light-ivory: #f8f5f0;
+            --text-light: #f5f5f5;
+            --text-muted: #b0b0b0;
+            --transition: all 0.4s cubic-bezier(0.2, 0, 0, 1);
+            --shadow-gold: 0 5px 20px rgba(212, 175, 55, 0.15);
+            --shadow-heavy: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-light);
+            background-color: var(--luxe-black);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        /* ===== ELEGANT GOLD HEADER ===== */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            background-color: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .logo a {
+            text-decoration: none;
+            color: var(--primary-gold);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-subtitle {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-top: 2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        .nav-menu a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            position: relative;
+            transition: var(--transition);
+            padding: 5px 0;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-gold);
+        }
+
+        .nav-menu a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            background: linear-gradient(90deg, var(--primary-gold), var(--secondary-gold));
+            bottom: 0;
+            left: 0;
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover:after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: 1px solid var(--primary-gold);
+            color: var(--primary-gold);
+            font-size: 1.3rem;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn:hover {
+            background-color: rgba(212, 175, 55, 0.1);
+        }
+
+        /* ===== LUXURY HERO SECTION ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding-top: 100px;
+            background: linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center 30%;
+            background-attachment: fixed;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            text-align: center;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+
+        .hero h1 span {
+            color: var(--primary-gold);
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            line-height: 1.8;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 18px 36px;
+            background: linear-gradient(45deg, var(--primary-gold), #e8c34a);
+            color: var(--luxe-black);
+            text-decoration: none;
+            border-radius: 2px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            transition: var(--transition);
+            border: none;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.3);
+            background: linear-gradient(45deg, #e8c34a, var(--primary-gold));
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        .about {
+            background-color: var(--luxe-dark);
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--text-light);
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary-gold), transparent);
+            margin: 15px auto 30px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 60px;
+            line-height: 1.8;
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-img {
+            width: 100%;
+            border-radius: 4px;
+            box-shadow: var(--shadow-heavy);
+            transition: var(--transition);
+        }
+
+        .about-img:hover {
+            transform: translateY(-10px);
+        }
+
+        .about-text h3 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: var(--primary-gold);
+        }
+
+        .about-text p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .experience-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background-color: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 20px 30px;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+
+        .experience-badge i {
+            font-size: 2rem;
+            color: var(--primary-gold);
+        }
+
+        /* ===== SERVICES SECTION ===== */
+        .services {
+            background-color: var(--luxe-black);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: var(--luxe-dark);
+            padding: 40px 30px;
+            border-radius: 4px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background-color: var(--primary-gold);
+            transform: scaleY(0);
+            transition: var(--transition);
+            transform-origin: top;
+        }
+
+        .service-card:hover:before {
+            transform: scaleY(1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-gold);
+            box-shadow: var(--shadow-heavy);
+        }
+
+        .service-icon {
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+            color: var(--primary-gold);
+        }
+
+        .service-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--text-light);
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .service-price {
+            display: block;
+            margin-top: 15px;
+            font-weight: 600;
+            color: var(--primary-gold);
+            font-size: 1.1rem;
+        }
+
+        /* ===== PORTFOLIO SECTION ===== */
+        .portfolio {
+            background-color: var(--luxe-dark);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            height: 320px;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-heavy);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 25px;
+            background: linear-gradient(transparent, rgba(10, 10, 10, 0.9));
+            transform: translateY(20px);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* ===== CONTACT & BOOKING ===== */
+        .contact {
+            background-color: var(--luxe-black);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: var(--primary-gold);
+        }
+
+        .contact-info p {
+            color: var(--text-muted);
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .contact-details {
+            background-color: var(--luxe-dark);
+            padding: 30px;
+            border-radius: 4px;
+            border-left: 4px solid var(--primary-gold);
+            margin: 30px 0;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .detail-item i {
+            color: var(--primary-gold);
+            font-size: 1.2rem;
+            width: 30px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background-color: var(--luxe-dark);
+            border-radius: 4px;
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 1.3rem;
+            transition: var(--transition);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary-gold);
+            color: var(--luxe-black);
+            transform: translateY(-5px);
+        }
+
+        .booking-form {
+            background-color: var(--luxe-dark);
+            padding: 50px 40px;
+            border-radius: 4px;
+            box-shadow: var(--shadow-heavy);
+        }
+
+        .booking-form h4 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 20px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            color: var(--text-light);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            background-color: rgba(255, 255, 255, 0.08);
+        }
+
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(45deg, var(--primary-gold), #e8c34a);
+            color: var(--luxe-black);
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #050505;
+            color: rgba(255, 255, 255, 0.6);
+            padding: 60px 0 30px;
+            text-align: center;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .footer-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: var(--primary-gold);
+        }
+
+        .footer-text {
+            font-size: 0.9rem;
+            margin-top: 40px;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 3.2rem;
+            }
+            
+            .about-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+            
+            section {
+                padding: 80px 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                background-color: var(--luxe-dark);
+                flex-direction: column;
+                padding: 100px 40px 40px;
+                transition: var(--transition);
+                box-shadow: var(--shadow-heavy);
+                z-index: 999;
+            }
+            
+            .nav-menu.active {
+                right: 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .booking-form {
+                padding: 40px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#home">Luxe Legacy Lashes <div class="logo-subtitle">BY MONICA</div></a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Luxe Legacy <span>Lashes</span> by Monica</h1>
+                <p class="hero-subtitle">Jacksonville's premier luxury eyelash artistry. Experience bespoke classic, volume, and hybrid extensions in a sanitary, professional studio dedicated to enhancing your natural beauty.</p>
+                <a href="#contact" class="btn-primary">
+                    <i class="fas fa-calendar-plus"></i>
+                    Book Your Luxury Experience
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">The Luxe Legacy Experience</h2>
+            <p class="section-subtitle">Where meticulous artistry meets unparalleled luxury in Jacksonville, FL</p>
+            
+            <div class="about-container">
+                <div>
+                    <img src="luxelegacylashes_bymonica_1706166352_3287884121810880556_64084644894.jpg" alt="Monica - Master Lash Artist" class="about-img">
+                </div>
+                <div class="about-text">
+                    <h3>Meet Your Artist</h3>
+                    <p>I'm Monica, the founder and lead artist behind Luxe Legacy Lashes. With extensive training and a passion for perfection, I've dedicated my career to mastering the art of eyelash extensions.</p>
+                    <p>My philosophy is simple: every client deserves a personalized, luxurious experience that prioritizes both stunning results and the health of your natural lashes. I work exclusively with the finest, lightweight materials to ensure comfort and longevity.</p>
+                    <p>My studio in Jacksonville is a serene, sanitary sanctuary where you can relax while I craft your custom lash design. I specialize in creating lash maps that complement your unique eye shape and lifestyle, ensuring you leave feeling confident and beautiful.</p>
+                    
+                    <div class="experience-badge">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <h4 style="margin-bottom: 5px; color: var(--text-light);">Certified Master Artist</h4>
+                            <p style="font-size: 0.9rem; margin: 0;">Trained in Classic, Volume & Mega Volume Techniques</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Signature Services</h2>
+            <p class="section-subtitle">Each service includes a complimentary consultation, lash bath, and expert aftercare guidance</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Classic Lashes</h3>
+                    <p>One extension applied to each natural lash for a refined, elegant look. Perfect for subtle enhancement and everyday wear.</p>
+                    <span class="service-price">Starting at $120</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Hybrid Lashes</h3>
+                    <p>A beautiful blend of classic and volume techniques. Creates a textured, dimensional look with both definition and fullness.</p>
+                    <span class="service-price">Starting at $160</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Volume Lashes</h3>
+                    <p>Multiple ultra-lightweight extensions applied to each natural lash. Achieves a dramatic, fluffy effect without heaviness.</p>
+                    <span class="service-price">Starting at $180</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Mega Volume</h3>
+                    <p>The ultimate luxury experience. Ultra-dense, lightweight fans create maximum drama and impact for special occasions.</p>
+                    <span class="service-price">Starting at $220</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-feather-alt"></i>
+                    </div>
+                    <h3>Lash Lift & Tint</h3>
+                    <p>Enhance your natural lashes with a perm and tint that curls and darkens for up to 8 weeks. No extensions required.</p>
+                    <span class="service-price">$85</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Lash Bath & Care</h3>
+                    <p>Professional cleansing and conditioning treatment to maintain lash health, hygiene, and longevity between fills.</p>
+                    <span class="service-price">$25</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Lash Gallery</h2>
+            <p class="section-subtitle">Browse transformations and find inspiration for your next luxurious look</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Classic Lash Set">
+                    <div class="gallery-overlay">
+                        <h4>Classic Set</h4>
+                        <p>Natural elegance</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Volume Lash Set">
+                    <div class="gallery-overlay">
+                        <h4>Volume Set</h4>
+                        <p>Dramatic fullness</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="data:image/jpeg;base64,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" alt="Hybrid Lash Set">
+                    <div class="gallery-overlay">
+                        <h4>Hybrid Set</h4>
+                        <p>Perfect balance</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mega Volume Set">
+                    <div class="gallery-overlay">
+                        <h4>Mega Volume</h4>
+                        <p>Maximum impact</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Book Your Appointment</h2>
+            <p class="section-subtitle">Contact us to schedule your luxury lash experience in Jacksonville, FL</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Visit Our Studio</h3>
+                    <p>I welcome clients by appointment only to ensure each guest receives my undivided attention and a truly personalized experience.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4 style="color: var(--text-light); margin-bottom: 5px;">Location</h4>
+                                <p>Serving Jacksonville & St. Johns, FL</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4 style="color: var(--text-light); margin-bottom: 5px;">Hours</h4>
+                                <p>Tuesday - Saturday: 9am - 6pm</p>
+                                <p style="font-size: 0.9rem; color: var(--text-muted);">By appointment only</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4 style="color: var(--text-light); margin-bottom: 5px;">Contact</h4>
+                                <p><a href="tel:+15612935727" style="color: var(--text-light); text-decoration: none;">+1 (561) 293-5727</a></p>
+                                <p style="font-size: 0.9rem; color: var(--text-muted);">Text or call to book</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4 style="color: var(--text-light); margin-bottom: 5px;">Email</h4>
+                                <p><a href="mailto:monyhenao22@gmail.com" style="color: var(--text-light); text-decoration: none;">monyhenao22@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/luxelegacylashes_bymonica/" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61554867248477" target="_blank" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="mailto:monyhenao22@gmail.com" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="booking-form">
+                    <h4>Request an Appointment</h4>
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interested In *</label>
+                            <select id="service" required>
+                                <option value="">Select a service</option>
+                                <option value="classic">Classic Lashes</option>
+                                <option value="hybrid">Hybrid Lashes</option>
+                                <option value="volume">Volume Lashes</option>
+                                <option value="mega">Mega Volume</option>
+                                <option value="lift">Lash Lift & Tint</option>
+                                <option value="fill">Lash Fill</option>
+                                <option value="consultation">Consultation</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" required placeholder="Tell me about your lash goals, any allergies, or special requests..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Submit Booking Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Luxe Legacy Lashes</div>
+            <p>Premium Eyelash Artistry | Jacksonville, FL</p>
+            <p style="margin-top: 10px; font-size: 0.9rem; opacity: 0.7;">
+                <a href="tel:+15612935727" style="color: rgba(255,255,255,0.7); text-decoration: none;">+1 (561) 293-5727</a> | 
+                <a href="mailto:monyhenao22@gmail.com" style="color: rgba(255,255,255,0.7); text-decoration: none;">monyhenao22@gmail.com</a>
+            </p>
+            <p style="margin-top: 10px; font-size: 0.9rem; opacity: 0.7;">By appointment only • All services include complimentary consultation</p>
+            <p class="footer-text">
+                © <span id="currentYear"></span> Luxe Legacy Lashes by Monica. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close menu when clicking links
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Form Submission (Demo - would need backend for real use)
+        const bookingForm = document.getElementById('bookingForm');
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const submitBtn = bookingForm.querySelector('.submit-btn');
+            const originalText = submitBtn.textContent;
+            
+            submitBtn.textContent = 'Sending Request...';
+            submitBtn.disabled = true;
+            
+            // In a real implementation, you would send form data to a server here.
+            // This is a demo simulation.
+            setTimeout(() => {
+                alert('Thank you for your booking request! Monica will contact you within 24 hours to confirm your appointment.');
+                bookingForm.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 1500);
+        });
+
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Smooth scrolling with offset for header
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const headerHeight = document.querySelector('header').offsetHeight;
+                    const targetPosition = targetElement.offsetTop - headerHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Header effect on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '15px 0';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.3)';
+            } else {
+                header.style.padding = '20px 0';
+                header.style.boxShadow = 'none';
+            }
+        });
+
+        // Set minimum date to today for booking form
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('date').min = today;
+    </script>
+</body>
+</html>
